@@ -47,3 +47,4 @@ prisma/dev.db-journal
 
 # PNGs dos cards: o founder/exportar-cards.sh refaz a partir do cards.html
 founder/imagens/cards/
+founder/pronto/

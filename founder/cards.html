@@ -52,6 +52,8 @@
   .flat{background:var(--ink)}
   .flat .scrim{display:none}
 
+  /* no card com rodape o texto precisa parar antes dele */
+  .card:has(.foot) .inner{padding-bottom:170px}
   .rule{width:132px;height:6px;background:var(--madder);margin:44px 0 0}
   .foot{position:absolute;left:92px;right:92px;bottom:64px;display:flex;justify-content:space-between;
         font-family:var(--body);font-weight:600;font-size:30px;color:rgba(243,244,241,.72)}
@@ -134,7 +136,6 @@
     <div class="eyebrow">Atelier Edite Borges</div>
     <h2>Em frente ao Festval</h2>
     <p>Bigorrilho, Curitiba. Manda a foto da peça no WhatsApp e você recebe o valor e o prazo.</p>
-    <div class="rule"></div>
   </div>
   <div class="foot"><span>@borgesmariaedite</span><span>Link na bio</span></div>
 </div>
