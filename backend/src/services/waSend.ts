@@ -58,10 +58,29 @@ async function post(rota: string, body: any, timeoutMs: number): Promise<SendTex
   }
 }
 
-/** Só dígitos; recusa o que claramente não é telefone antes de gastar request. */
-function normalizeNumber(number: string): string | null {
+/** DDI padrão. O cadastro de clientes é digitado à mão e quase nunca tem o 55. */
+const DDI_PADRAO = process.env.DEFAULT_COUNTRY_CODE || '55';
+
+/**
+ * Monta o número no formato que a Evolution espera (DDI + DDD + número).
+ *
+ * O `phonesMatch` do waService já era "tolerante a 55/DDD ausentes" para
+ * COMPARAR — mas o envio não tinha tolerância nenhuma e mandava o que viesse.
+ * Telefone digitado no cadastro sai como `41995937861`, que não forma JID
+ * válido: a Evolution devolve 400 e a tela dizia só "falha ao enviar".
+ *
+ * Regra:
+ *   10 ou 11 dígitos  -> DDD + número sem DDI, prefixa o DDI padrão.
+ *                        (vale inclusive para o DDD 55 de Santa Maria/RS,
+ *                         que vira 5555… corretamente)
+ *   12 ou 13 com DDI  -> já está completo.
+ *   demais            -> número estrangeiro ou lixo; passa/recusa sem inventar.
+ */
+export function normalizeNumber(number: string): string | null {
   const clean = (number || '').replace(/\D/g, '');
-  return clean.length >= 10 ? clean : null;
+  if (clean.length < 10) return null;
+  if (clean.length <= 11) return DDI_PADRAO + clean;
+  return clean;
 }
 
 export async function sendText(number: string, text: string): Promise<SendTextResult> {

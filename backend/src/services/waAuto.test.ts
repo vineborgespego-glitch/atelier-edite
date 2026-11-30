@@ -15,8 +15,10 @@ assert.equal(isBusinessHours(spm('2026-08-21T13:00:00Z')), true, 'sexta 10h SP')
 assert.equal(isBusinessHours(spm('2026-08-21T11:59:00Z')), false, 'sexta 08h59 SP');
 assert.equal(isBusinessHours(spm('2026-08-21T12:00:00Z')), true, 'sexta 09h00 SP');
 assert.equal(isBusinessHours(spm('2026-08-21T21:00:00Z')), false, 'sexta 18h SP (fechou)');
-assert.equal(isBusinessHours(spm('2026-08-22T15:00:00Z')), true, 'sabado 12h SP');
-assert.equal(isBusinessHours(spm('2026-08-22T17:00:00Z')), false, 'sabado 14h SP');
+// O ateliê não abre sábado. O teste esperava aberto — sobra de quando abria —
+// e ficou vermelho contra um HORARIO que só tem segunda a sexta.
+assert.equal(isBusinessHours(spm('2026-08-22T15:00:00Z')), false, 'sabado 12h SP (fechado)');
+assert.equal(isBusinessHours(spm('2026-08-22T17:00:00Z')), false, 'sabado 14h SP (fechado)');
 assert.equal(isBusinessHours(spm('2026-08-23T15:00:00Z')), false, 'domingo');
 assert.equal(isBusinessHours(spm('2026-08-21T03:00:00Z')), false, 'madrugada SP');
 

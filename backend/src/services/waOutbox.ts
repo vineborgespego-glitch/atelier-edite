@@ -49,13 +49,15 @@ export async function approveAndSend(userId: string, id: string, content?: strin
   const texto = (content || item.content).trim();
   if (!texto) return { ok: false, error: 'Mensagem vazia' };
 
-  const enviou = await sendAuto(userId, item.phone, texto, item.msgType);
-  if (!enviou) {
+  const envio = await sendAuto(userId, item.phone, texto, item.msgType);
+  if (!envio.ok) {
+    // guarda o motivo real: sem ele a tela só dizia "falha" e não dava o que fazer
+    const motivo = envio.error || 'motivo não informado pela Evolution';
     await prisma.waOutbox.update({
       where: { id },
-      data: { content: texto, error: 'Falha no envio — tente de novo' },
+      data: { content: texto, error: motivo },
     });
-    return { ok: false, error: 'Falha ao enviar pela Evolution' };
+    return { ok: false, error: `Falha ao enviar pela Evolution: ${motivo}` };
   }
 
   await prisma.waOutbox.update({
