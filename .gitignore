@@ -44,3 +44,6 @@ prisma/dev.db-journal
 
 # artefatos de build — nunca versionar
 *.zip
+
+# PNGs dos cards: o founder/exportar-cards.sh refaz a partir do cards.html
+founder/imagens/cards/
