@@ -350,3 +350,262 @@ Só peças com autorização.
   precisa poder chegar a pé.
 - **Se o reel não tiver gancho nos 3 primeiros segundos, ele não existe.** O texto na
   tela entra no frame 1, não no 3.
+
+---
+
+# As séries
+
+Os 16 posts acima são o relançamento: têm data e acabam. As séries abaixo são o
+motor depois dele — formato com nome, no mesmo dia da semana, para a pessoa esperar.
+**Série cria expectativa; post avulso não.**
+
+Começam em **12/01**, porque dezembro já está cheio e o ateliê fecha dia 23. A única
+que começa agora é a dos stories de avaliação, que não ocupa o feed.
+
+| Dia | O que sai |
+|---|---|
+| Segunda | Story: a peça da semana + enquete "dá ou não dá" |
+| Terça | **Dá conserto?** — a resposta da enquete |
+| Quinta | **O nome certo** — uma palavra do ofício |
+| Sábado | **Por que soltou** (quinzenal) ou as peças da semana |
+| Sexta | Story: uma avaliação real do Google |
+
+Duas regras que valem para todas:
+
+- **Marque a localização** em todo post. 42% dos seguidores de hoje estão fora de
+  Curitiba, e eles não compram. Alcance grande e distante piora a conta.
+- **O número que diz se funcionou é conversa nova no WhatsApp**, não curtida. Com 173
+  seguidores, taxa de engajamento é ruído.
+
+---
+
+## Série A — "Dá conserto?" (terças)
+
+A mecânica, que é o que faz ela funcionar: **segunda** sai um story com a foto de uma
+peça real e a enquete *Dá / Não dá*. **Terça** sai o post com a resposta e o porquê.
+A pessoa volta pra ver se acertou — é a única mecânica aqui que traz o seguidor duas
+vezes. Peça de cliente só com autorização; na dúvida, use peça da própria Edite.
+
+Formato do post: foto ou reel curto da peça, e a legenda abaixo. Sempre termina
+dizendo o que **não** daria, porque é isso que separa opinião de julgamento.
+
+### A1 · Terça 12/01 — o jeans rasgado na entreperna
+
+**Gravar/fotografar:** o rasgo aberto, contra a luz. Depois a mão esticando o tecido
+em volta dele.
+
+> **Dá conserto.** E foi o que a enquete de ontem errou.
+>
+> Rasgo na entreperna de jeans tem conserto, sim: entra um reforço por dentro e a
+> costura fecha por cima. Dura anos.
+>
+> O que decide não é o rasgo — é o tecido em volta dele. Se estiver puído, fino de
+> tanto uso, a costura nova segura e o tecido do lado abre na semana seguinte. Aí eu
+> digo que não vale.
+>
+> É por isso que eu preciso ver a peça, não só a foto: o puído a foto não mostra.
+>
+> Manda a sua no WhatsApp que eu te digo. Link na bio.
+
+`#daconserto #jeans #costuracuritiba #ateliedecostura #bigorrilho`
+
+### A2 · Terça 19/01 — o vestido dois números maior
+
+**Fotografar:** o avesso do vestido, com a margem de costura da lateral aberta e a
+fita métrica em cima dela.
+
+> **Dá — e quase ninguém sabe por quê.**
+>
+> Vestido de festa costuma vir com 2 a 3 cm de tecido guardado dentro de cada lateral.
+> É margem de costura, e é de propósito: a fábrica deixa pra permitir ajuste.
+>
+> Com isso dá pra tirar um número, às vezes dois. Diminuir é quase sempre possível.
+>
+> Aumentar é a outra história: só dá até onde a margem alcança. Passou disso, não tem
+> de onde tirar pano — e remendar lateral de vestido de festa aparece.
+>
+> Vai ter festa? Manda a foto e as medidas. Link na bio.
+
+`#vestidodefesta #daconserto #costuracuritiba #curitiba #ajustedevestido`
+
+### A3 · Terça 26/01 — o tricô com buraco de traça
+
+**Fotografar:** o buraco de perto, e depois o cerzido pronto na contraluz.
+
+> **Dá. O susto não é o conserto, é o preço.**
+>
+> Buraco de traça em tricô fecha por cerzido: refaz-se o ponto com linha da mesma cor,
+> laçada por laçada, até o buraco sumir. Feito direito, você não acha depois.
+>
+> Só que é hora de mão, não é máquina. Um buraco do tamanho de uma moeda leva mais
+> tempo que uma barra inteira — e o preço segue isso.
+>
+> Então a pergunta não é se dá. É se a peça merece. Num casaco bom ou numa peça de
+> família, merece quase sempre.
+>
+> Manda a foto que eu te digo o tempo e o valor antes de você decidir. Link na bio.
+
+`#tricô #cerzido #daconserto #ateliedecostura #costuracuritiba`
+
+---
+
+## Série B — "O nome certo" (quintas)
+
+Uma palavra do ofício por semana. Ensinar o vocabulário é o que transforma prestador
+em especialista — e resolve o problema de quem chega sem saber pedir o que quer.
+Formato: foto da parte da peça, com a palavra grande em cima. Legenda curta.
+
+### B1 · Quinta 14/01 — cós
+
+> **Cós.**
+>
+> É a tira de tecido que fecha a cintura da calça ou da saia, onde ficam o botão e as
+> passadeiras do cinto.
+>
+> Importa saber o nome porque é ali que quase todo ajuste de cintura acontece. E
+> porque mexer no cós muda a calça inteira: aperta no cós e o quadril continua igual,
+> então a calça pode enrugar embaixo. Ajuste bom quase nunca é só no cós — desce pelas
+> laterais junto.
+>
+> Quando alguém chega dizendo "só aperta a cintura", é disto que a gente está falando.
+
+`#onomecerto #costura #ateliedecostura #curitiba #bigorrilho`
+
+### B2 · Quinta 21/01 — cava
+
+> **Cava.**
+>
+> É o buraco onde a manga entra — o contorno que passa por baixo do braço e sobe até
+> o ombro.
+>
+> É o nome que mais falta na hora de explicar o incômodo. A pessoa diz "a manga está
+> apertada", experimenta uma manga mais larga e continua apertada. Porque o problema
+> não era a manga: era a cava alta ou pequena demais, prendendo o braço na raiz.
+>
+> Cava é ajuste delicado: mexe no equilíbrio do ombro todo. Mas é o que faz um blazer
+> parar de incomodar.
+
+`#onomecerto #costura #alfaiataria #ateliedecostura #costuracuritiba`
+
+### B3 · Quinta 28/01 — entretela
+
+> **Entretela.**
+>
+> É uma camada que vai escondida dentro do colarinho, do punho, da gola e do cós. Você
+> nunca vê. Ela é que dá firmeza — sem ela, o colarinho vira pano mole.
+>
+> Na maioria das peças de hoje ela é colada, não costurada. Com o tempo e com a
+> lavagem, a cola solta: aí aparecem aquelas bolhas e ondas no colarinho, e a camisa
+> parece estragada.
+>
+> Tem conserto: tira a entretela velha e põe outra. A camisa volta a ter cara de nova.
+
+`#onomecerto #camisa #ateliedecostura #costuracuritiba #curitiba`
+
+---
+
+## Série C — "Por que soltou" (sábados, a cada 15 dias)
+
+Análise do defeito, sem apontar ninguém. Peça que chegou estragada, e a explicação do
+que aconteceu. É o formato mais técnico — e o que mais rende "nossa, não sabia".
+
+### C1 · Sábado 16/01 — a barra que abriu inteira de uma vez
+
+**Gravar:** puxar uma ponta de linha e a barra abrindo sozinha, em tempo real. O
+vídeo é o post: ninguém acredita até ver.
+
+> **Não foi uso. Foi o tipo do ponto.**
+>
+> Barra feita em ponto corrente abre inteira se você puxar a ponta certa. Não arrebenta
+> aos poucos: desfaz como um zíper, do jeito que você está vendo.
+>
+> É o ponto que a indústria usa porque é rápido e barato, e é o mesmo dos sacos de
+> ração. Numa calça, basta uma linha presa num salto pra começar.
+>
+> Quando eu refaço, não devolvo em ponto corrente. E se a sua abriu assim, não é que a
+> calça seja ruim — é que ela veio com o ponto da pressa.
+
+`#porquesoltou #barradecalca #costura #ateliedecostura #curitiba`
+
+### C2 · Sábado 30/01 — o zíper que abre sozinho
+
+**Gravar:** o zíper fechado abrindo sozinho ao sentar. Depois o cursor de perto.
+
+> **O zíper está inteiro. O problema é o cursor.**
+>
+> Quando um zíper fechado abre sozinho, quase nunca é dente quebrado. É o cursor — a
+> peça que corre — que abriu com o uso e parou de apertar os dentes um contra o outro.
+>
+> Dá pra ver: feche e olhe de lado. Se os dentes se separam logo atrás do cursor, é ele.
+>
+> E isso muda o preço: trocar só o cursor é bem mais barato que trocar o zíper inteiro.
+> Tem oficina que troca o zíper todo sem olhar.
+>
+> Manda a foto do seu. Link na bio.
+
+`#porquesoltou #trocadeziper #consertoderoupa #ateliedecostura #costuracuritiba`
+
+---
+
+## Série D — "Isso eu não faço" (sem data: quando acontecer)
+
+Recusar em público gera mais confiança do que aceitar. Não force: publique quando a
+situação aparecer de verdade, umas poucas vezes por ano. Sem foto da peça da cliente,
+sem nada que identifique quem trouxe.
+
+**D1 — quando sai mais caro que uma nova**
+> Hoje eu disse não para uma peça.
+>
+> Era conserto grande numa peça simples: forro inteiro, duas laterais e o zíper. Ia
+> passar do preço de uma nova igual. Eu podia fazer, e podia cobrar. Mas a pessoa ia
+> levar pra casa um gasto que não se paga.
+>
+> Conserto vale quando a peça vale: tecido bom, corte que você não acha mais, peça de
+> família, ou simplesmente aquela que serve em você como nenhuma outra. Por uma peça
+> comum de fast fashion, raramente compensa.
+>
+> Eu digo isso antes de começar, não depois.
+
+**D2 — quando o tecido não aguenta**
+> Esse não teve jeito, e eu prefiro falar.
+>
+> Tem tecido que chega no fim: couro ressecado que esfarela, malha com a trama já
+> aberta, seda que rasga ao lado de onde você costura. Dá pra costurar — e abre de novo
+> a dois centímetros dali, em uma semana.
+>
+> Nessas eu não pego. Não é falta de técnica: é que a linha nova fica mais forte que o
+> tecido velho, e o tecido cede antes.
+
+**D3 — quando o prazo não dá**
+> Prefiro dizer que não dá tempo a dizer que dá.
+>
+> Peça de festa precisa de prova, e prova precisa de dia marcado. Quando alguém chega
+> na véspera, eu digo não — porque o risco não é meu, é da pessoa chegar no evento com
+> a peça errada.
+>
+> Se a sua festa tem data, me procure com antecedência. O prazo eu fecho na hora, e
+> fechado quer dizer fechado.
+
+---
+
+## Série E — "Quem já deixou peça aqui" (story, sextas — começa já)
+
+Uma avaliação real do Google por semana, no story. **Não precisa esperar janeiro:
+pode começar na sexta 04/12.**
+
+São 27 avaliações, nota 5,0, e hoje elas não aparecem no Instagram. É a prova social
+mais forte do ateliê, já escrita por clientes, de graça.
+
+Como montar cada story:
+1. Foto de uma peça do tipo que a pessoa elogiou (não precisa ser a peça dela).
+2. Por cima, o texto da avaliação, **copiado palavra por palavra**, e o primeiro nome.
+3. Embaixo: "avaliação no Google" e o link do perfil, em figurinha de link.
+
+As duas que já estão no site, para começar:
+
+> "Maravilhoso, meu terno ficou muito bom!" — gmc digital
+
+> "Sempre levo minhas peças lá e saem exatamente como eu pedi!" — Pérola Moura Issa
+
+E a regra que não muda: **avaliação é da pessoa, não nossa.** Copiada como está, sem
+corrigir, sem melhorar, sem inventar uma nova quando as 27 acabarem.
