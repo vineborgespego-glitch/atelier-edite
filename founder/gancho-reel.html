@@ -1,0 +1,36 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Gancho do reel — couro</title>
+<!--
+  Camada de texto do reel do couro, 1080x1920 com fundo transparente.
+  Exportar: ver founder/exportar-gancho.sh  (Chrome com --default-background-color=00000000)
+  Mesma paleta e fontes dos cards (founder/cards.html).
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{ --giz:#F3F4F1; --madder:#A8383A; }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1080px;height:1920px;background:transparent}
+  .layer{position:relative;width:1080px;height:1920px;overflow:hidden;color:var(--giz);
+         font-family:"Nunito",ui-rounded,system-ui,sans-serif}
+  /* o fundo e parede clara: sem escurecer, texto branco some */
+  .scrim{position:absolute;left:0;right:0;top:0;height:1180px;
+         background:linear-gradient(180deg,rgba(22,35,58,.90) 0%,rgba(22,35,58,.78) 46%,
+                    rgba(22,35,58,.42) 78%,rgba(22,35,58,0) 100%)}
+  .inner{position:absolute;left:84px;right:84px;top:300px}
+  .eyebrow{font-weight:700;font-size:34px;letter-spacing:.16em;text-transform:uppercase;
+           color:#E7ADAD;margin-bottom:34px}
+  h1{font-family:"Quicksand",ui-rounded,system-ui,sans-serif;font-weight:300;
+     font-size:136px;line-height:1.0;letter-spacing:-.01em}
+  .rule{width:150px;height:7px;background:var(--madder);margin-top:48px}
+</style>
+<div class="layer">
+  <div class="scrim"></div>
+  <div class="inner">
+    <div class="eyebrow">Bastidor do ateliê</div>
+    <h1>Antes da tesoura,<br>a fita.</h1>
+    <div class="rule"></div>
+  </div>
+</div>
