@@ -18,5 +18,5 @@ shot() { # $1=card  $2=largura  $3=altura
 }
 
 for c in c1 c2 c3 c4 c5 c6 c7 c8 c9 c10; do shot "$c" 1080 1350; done
-for s in s1 s2; do shot "$s" 1080 1920; done
+for s in s1 s2 s3 s4; do shot "$s" 1080 1920; done
 echo "pronto: $OUT"
