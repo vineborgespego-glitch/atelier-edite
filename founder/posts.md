@@ -98,10 +98,11 @@ janela. Uma foto só.
 
 ---
 
-## 4 · Terça 08/12 — reel · peça de festa
+## 4 · Quinta 10/12 — reel · peça de festa
 
-**Gravar:** vestido no manequim, alfinete marcando a lateral (3s). Corte. Detalhe da
-costura em tecido fino (4s). Corte. Vestido pronto, no cabide, girando devagar (5s).
+**Montado e pronto para postar:** `founder/pronto/reel-festa/reel-festa.mp4`, 18,9 s.
+Vem dos sete brutos de 04/12 (vestido azul tomara-que-caia). Para refazer:
+`bash founder/montar-reel-festa.sh`.
 
 **Texto na tela:** Vai ter festa em dezembro?
 
@@ -111,8 +112,8 @@ costura em tecido fino (4s). Corte. Vestido pronto, no cabide, girando devagar (
 > Então essa é a semana. Peça de festa tem prova marcada e prazo fechado antes do
 > evento — e para isso ela precisa entrar aqui com tempo.
 >
-> O ateliê fecha de 24 de dezembro a 5 de janeiro. Para entregar antes, a peça precisa
-> estar aqui até a semana que vem.
+> O ateliê fecha de 24 de dezembro a 5 de janeiro, e a última retirada é dia 23. Para
+> entregar antes, a peça precisa estar aqui até sexta que vem, dia 18.
 >
 > Manda a foto do vestido agora que a Edite te diz se dá tempo. Link na bio.
 
@@ -132,7 +133,7 @@ Story seguinte, no dia: "Barra ganhou. Então amanhã tem barra de jeans aqui."
 
 ---
 
-## 6 · Quinta 10/12 — reel · barra de jeans
+## 6 · Sábado 12/12 — reel · barra de jeans
 
 **Gravar:** a barra original do jeans sendo descosturada (3s). Corte. A barra de
 fábrica sendo recolocada na altura nova (6s). Corte. A calça no pé, barra de fábrica
@@ -155,7 +156,10 @@ intacta (5s).
 
 ---
 
-## 7 · Sábado 12/12 — foto · antes e depois
+## 7 · Sem data — foto · antes e depois
+
+Saiu do sábado 12/12 quando a barra de jeans foi adiada para lá. Entra na primeira
+vaga livre depois que a cliente autorizar.
 
 **Antes de postar: peça autorização à cliente, por escrito no WhatsApp.** Sem o sim
 dela, troque por outro post de bastidor.

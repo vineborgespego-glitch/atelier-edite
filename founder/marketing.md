@@ -134,11 +134,14 @@ e volta no dia 6.
 
 | Dia | Canal | O que sai |
 |---|---|---|
-| Ter 08/12 | Instagram, reel | Gancho 9: vestido de festa, ajuste fino, prazo fechado. Chamada: **última semana para peça de festa de dezembro** |
 | Qua 09/12 | Story | Enquete: "o que está parado no seu armário?" — barra / cintura / zíper / outro |
-| Qui 10/12 | Instagram, reel | Gancho 4: barra de jeans mantendo a barra de fábrica |
+| Qui 10/12 | Instagram, reel | Gancho 9: vestido de festa, ajuste fino, prazo fechado. Chamada: **última semana para peça de festa de dezembro** (adiado de 08/12; o reel foi montado em 10/12) |
 | Sex 11/12 | Parceiros | Cartão no balcão de três vizinhos da quadra |
-| Sáb 12/12 | Instagram, foto | Antes e depois de uma peça pronta (com autorização da cliente) |
+| Sáb 12/12 | Instagram, reel | Gancho 4: barra de jeans mantendo a barra de fábrica (adiado de 10/12) |
+
+O "antes e depois" que estava marcado para 12/12 ficou **sem data**: ele depende
+da autorização por escrito da cliente, então entra na primeira vaga livre depois
+que ela responder.
 
 ### Semana 3 — o armário parado (15 a 19/12)
 
